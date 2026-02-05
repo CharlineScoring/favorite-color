@@ -1,1 +1,1 @@
-# favorite-color
+PINK IS THE BEST COLOR EVER! This pink room is gorgeous! Specifically baby pink, hot pink is kind of meh.
